@@ -21,4 +21,9 @@ https://github.com/IBM/telco-customer-churn-on-icp4d
 Metrics and charts are in `reports/`; see `reports/Project_Report.pdf`.
 
 ## Screenshots
-Add your own to `screenshots/`.
+![Dashboard](screenshots/01_dashboard_overview.png)
+![Model comparison](screenshots/02_model_comparison.png)
+![ROC curve](screenshots/03_roc_curve.png)
+![Feature importance](screenshots/04_feature_importance.png)
+![Web prediction](screenshots/05_web_prediction.png)
+![API response](screenshots/06_api_response.png)
