@@ -13,7 +13,7 @@ CSV data -> cleaning -> feature engineering (`src/features.py`) -> scaling / one
 ## Deploy (Render)
 Push to GitHub, create a Web Service on Render from the repo (Docker runtime).
 
-**Live Demo:** https://cognevance-predictiveanalytics.onrender.com
+**Live Demo:** https://cognevance-predictiveanalytics.onrender.com  
 **API Docs:** https://cognevance-predictiveanalytics.onrender.com/docs
 
 ## Dataset
