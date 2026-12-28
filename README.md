@@ -13,6 +13,9 @@ CSV data -> cleaning -> feature engineering (`src/features.py`) -> scaling / one
 ## Deploy (Render)
 Push to GitHub, create a Web Service on Render from the repo (Docker runtime).
 
+**Live Demo:** https://cognevance-predictiveanalytics.onrender.com
+**API Docs:** https://cognevance-predictiveanalytics.onrender.com/docs
+
 ## Dataset
 IBM Telco Customer Churn sample, 7,043 rows:
 https://github.com/IBM/telco-customer-churn-on-icp4d
